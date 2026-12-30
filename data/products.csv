@@ -1,0 +1,37 @@
+product_id,product_name,category,sub_category
+P001,Laptop Model 1,Technology,Laptop
+P002,Laptop Model 2,Technology,Laptop
+P003,Laptop Model 3,Technology,Laptop
+P004,Phone Model 1,Technology,Phone
+P005,Phone Model 2,Technology,Phone
+P006,Phone Model 3,Technology,Phone
+P007,Accessories Model 1,Technology,Accessories
+P008,Accessories Model 2,Technology,Accessories
+P009,Accessories Model 3,Technology,Accessories
+P010,Cookware Model 1,Home & Kitchen,Cookware
+P011,Cookware Model 2,Home & Kitchen,Cookware
+P012,Cookware Model 3,Home & Kitchen,Cookware
+P013,Furniture Model 1,Home & Kitchen,Furniture
+P014,Furniture Model 2,Home & Kitchen,Furniture
+P015,Furniture Model 3,Home & Kitchen,Furniture
+P016,Appliances Model 1,Home & Kitchen,Appliances
+P017,Appliances Model 2,Home & Kitchen,Appliances
+P018,Appliances Model 3,Home & Kitchen,Appliances
+P019,Clothing Model 1,Fashion,Clothing
+P020,Clothing Model 2,Fashion,Clothing
+P021,Clothing Model 3,Fashion,Clothing
+P022,Footwear Model 1,Fashion,Footwear
+P023,Footwear Model 2,Fashion,Footwear
+P024,Footwear Model 3,Fashion,Footwear
+P025,Bags Model 1,Fashion,Bags
+P026,Bags Model 2,Fashion,Bags
+P027,Bags Model 3,Fashion,Bags
+P028,Skincare Model 1,Beauty,Skincare
+P029,Skincare Model 2,Beauty,Skincare
+P030,Skincare Model 3,Beauty,Skincare
+P031,Haircare Model 1,Beauty,Haircare
+P032,Haircare Model 2,Beauty,Haircare
+P033,Haircare Model 3,Beauty,Haircare
+P034,Fragrance Model 1,Beauty,Fragrance
+P035,Fragrance Model 2,Beauty,Fragrance
+P036,Fragrance Model 3,Beauty,Fragrance
